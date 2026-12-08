@@ -27,11 +27,10 @@ test('Check user authorized', async () => {
 })
 
 test('Delete book', async () => {
-    let response = await BookController.deleteBook();
+    const response = await BookController.deleteBook();
   // expect(response.status).toBe(204);
   // console.log(response.data)
   // expect(response.data.books[0].isbn).toBe('9781449331818');
-  response = await BookController.deleteBook();
 expect(response.status).toBe(204);
 })
 
